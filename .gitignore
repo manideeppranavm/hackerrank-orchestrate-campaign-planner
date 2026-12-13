@@ -1,0 +1,21 @@
+# Python bytecode and local tool caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local credentials and environment files
+.env
+.env.*
+!.env_example
+
+# Generated run outputs and traces
+output.csv
+output.*.csv
+*.jsonl
+*.log
+
+# Operating-system files
+.DS_Store
+Thumbs.db
